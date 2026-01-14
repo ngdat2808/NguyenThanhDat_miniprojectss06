@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Đăng ký lịch khám</h1>
+    </header>
+    <main>
+      <div class="menu">
+        <a href="index.html">Trang chủ</a>
+        <a href="dichvu.html">Dịch vụ</a>
+        <a href="appointment.html">Đăng ký lịch khám</a>
+      </div>
+      <br />
+      <form>
+        <div>
+          <label for="fullname"><b>Họ và tên</b></label>
+          <br />
+          <input type="fullname" placeholder="Nhập họ tên" />
+        </div>
+        <br />
+        <div>
+          <label for="email"><b>Email</b></label>
+          <br />
+          <input type="email" placeholder="example@gmail.com" required />
+        </div>
+        <br />
+        <div>
+          <label for="phone"><b>Số điện thoại</b></label>
+          <br />
+          <input type="tel" />
+        </div>
+        <br />
+        <div>
+          <label for="service"><b>Chọn dịch vụ</b></label>
+          <br />
+          <select name="" id="service">
+            <option value=""><b>Khám răng tổng quát</b></option>
+            <option value="">Lấy cao răng</option>
+            <option value="">Tẩy trắng răng</option>
+            <option value="">Niềng răng</option>
+          </select>
+        </div>
+        <br />
+        <div>
+          <label for="date"><b>Ngày khám</b></label>
+          <br />
+          <input type="date" />
+        </div>
+        <br />
+        <div>
+          <label for="note"><b>Ghi chú thêm</b></label>
+          <br />
+          <textarea
+            id="note"
+            cols="20"
+            rows="2"
+            placeholder="Yêu cầu thêm..."
+          ></textarea>
+        </div>
+        <br />
+        <button type="submit">Gửi đăng ký</button>
+      </form>
+    </main>
+    <br />
+    <footer>
+      <div>&copy; 2026 Nha Khoa Chăm Sóc Nụ Cười Việt</div>
+      <div>Địa chỉ: 123 Đường Nụ Cười - Hotline: 0900 000 000</div>
+    </footer>
+  </body>
+</html>
